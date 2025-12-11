@@ -9,6 +9,10 @@
 
 # Introduction to GitHub
 hello
+fix-bot
+fix-bot
+Triggering GitHub bot.
+
 _Get started using GitHub in less than an hour._
 
 </header>
